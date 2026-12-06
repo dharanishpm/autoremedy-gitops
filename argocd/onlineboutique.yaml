@@ -1,0 +1,22 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: onlineboutique
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/dharanishpm/autoremedy-gitops.git
+    targetRevision: main
+    path: charts/onlineboutique
+    helm:
+      releaseName: onlineboutique
+      valueFiles:
+        - values-demo.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

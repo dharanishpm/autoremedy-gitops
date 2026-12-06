@@ -1,0 +1,25 @@
+# Environment values for the AutoRemedy EKS demo.
+# Argo CD deploys charts/onlineboutique with this file (see argocd/onlineboutique.yaml).
+# AutoRemedy remediation PRs may change only `replicas` keys in this file.
+
+frontend:
+  platform: aws
+  replicas: 1
+adService:
+  replicas: 1
+cartService:
+  replicas: 1
+checkoutService:
+  replicas: 1
+currencyService:
+  replicas: 1
+emailService:
+  replicas: 1
+paymentService:
+  replicas: 1
+productCatalogService:
+  replicas: 1
+recommendationService:
+  replicas: 1
+shippingService:
+  replicas: 1
