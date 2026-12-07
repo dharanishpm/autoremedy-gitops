@@ -12,7 +12,7 @@ cartService:
 checkoutService:
   replicas: 1
 currencyService:
-  replicas: 0
+  replicas: 1
 emailService:
   replicas: 1
 paymentService:
